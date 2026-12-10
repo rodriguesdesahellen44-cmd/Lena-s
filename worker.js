@@ -196,3 +196,4 @@ export default {
     return jsonResponse({ story }, 200, origin);
   },
 };
+
