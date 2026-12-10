@@ -5,7 +5,7 @@
   "compatibility_date": "2026-12-10",
   "workers_dev": true,
   "vars": {
-    "ALLOWED_ORIGIN": "https://SEU-USUARIO.github.io",
+    "ALLOWED_ORIGIN": "https://girassoles-de-lena.pages.dev",
     "GEMINI_MODEL": "gemini-4-hydrogen"
   },
   "ratelimits": [
