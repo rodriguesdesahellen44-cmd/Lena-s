@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "girassois-de-lena-ai",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-10",
+  "workers_dev": true,
+  "vars": {
+    "ALLOWED_ORIGIN": "https://SEU-USUARIO.github.io",
+    "GEMINI_MODEL": "gemini-4-hydrogen"
+  },
+  "ratelimits": [
+    {
+      "name": "AI_RATE_LIMIT",
+      "namespace_id": "29471",
+      "simple": {
+        "limit": 5,
+        "period": 60
+      }
+    }
+  ]
+}
